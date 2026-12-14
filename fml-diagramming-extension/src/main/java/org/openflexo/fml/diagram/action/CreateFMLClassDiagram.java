@@ -145,7 +145,6 @@ public class CreateFMLClassDiagram extends FlexoAction<CreateFMLClassDiagram, Vi
 
 		CreateBasicVirtualModelInstance action = CreateBasicVirtualModelInstance.actionType.makeNewAction(vmFolder, null, getEditor());
 		action.setNewVirtualModelInstanceName(getClassDiagramName());
-		action.setNewVirtualModelInstanceTitle(getClassDiagramName());
 		action.setVirtualModel(classDiagramVirtualModel);
 		CreationScheme creationScheme = classDiagramVirtualModel.getCreationSchemes().get(0);
 		action.setCreationScheme(creationScheme);

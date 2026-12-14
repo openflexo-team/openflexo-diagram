@@ -177,7 +177,6 @@ public class TestFMLClassDiagramVirtualModel extends OpenflexoProjectAtRunTimeTe
 		CreateBasicVirtualModelInstance action = CreateBasicVirtualModelInstance.actionType
 				.makeNewAction(editor.getProject().getVirtualModelInstanceRepository().getRootFolder(), null, editor);
 		action.setNewVirtualModelInstanceName("LibraryClassDiagram");
-		action.setNewVirtualModelInstanceTitle("LibraryClassDiagram");
 		action.setVirtualModel(classDiagram);
 		CreationScheme init = classDiagram.getCreationSchemes().get(0);
 		action.setCreationScheme(init);

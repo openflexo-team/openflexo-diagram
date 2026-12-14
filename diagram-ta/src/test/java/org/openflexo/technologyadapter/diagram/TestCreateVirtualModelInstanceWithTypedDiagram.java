@@ -218,7 +218,6 @@ public class TestCreateVirtualModelInstanceWithTypedDiagram extends OpenflexoPro
 		CreateBasicVirtualModelInstance action = CreateBasicVirtualModelInstance.actionType
 				.makeNewAction(project.getVirtualModelInstanceRepository().getRootFolder(), null, editor);
 		action.setNewVirtualModelInstanceName("MyView");
-		action.setNewVirtualModelInstanceTitle("Test creation of a new view");
 		action.setVirtualModel(newViewPoint);
 		action.doAction();
 		assertTrue(action.hasActionExecutionSucceeded());
@@ -247,7 +246,6 @@ public class TestCreateVirtualModelInstanceWithTypedDiagram extends OpenflexoPro
 	public void testCreateVirtualModelInstance() {
 		CreateBasicVirtualModelInstance action = CreateBasicVirtualModelInstance.actionType.makeNewAction(newView, null, editor);
 		action.setNewVirtualModelInstanceName("MyVirtualModelInstance");
-		action.setNewVirtualModelInstanceTitle("Test creation of a new FMLRTVirtualModelInstance");
 		action.setVirtualModel(newVirtualModel);
 		action.setCreationScheme(newVirtualModel.getCreationSchemes().get(0));
 
